@@ -1,0 +1,36 @@
+{
+  "id": "nemotron-stt",
+  "name": "Nemotron Whisper STT",
+  "version": "0.1.0",
+  "apiVersion": "1",
+  "type": "stt",
+  "entrypoint": "dist/index.js",
+  "author": "Natively community",
+  "homepage": "https://github.com/Natively-AI-assistant/natively-nemotron-stt",
+  "engines": { "natively": ">=3.3.1" },
+  "permissions": ["filesystem.models"],
+  "models": [
+    {
+      "key": "nemotron-3b-asr-rnnt-onnx",
+      "format": "onnx",
+      "source": "huggingface",
+      "repo": "nvidia/Nemotron-Streamless-ASR",
+      "file": "encoder.onnx",
+      "approxBytes": 3800000000,
+      "revision": "0000000000000000000000000000000000000000",
+      "sha256": null,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://huggingface.co/nvidia/Nemotron-Streamless-ASR/resolve/main/LICENSE",
+        "redistributable": true,
+        "commercialUseRestricted": false,
+        "requiresAcknowledgement": false
+      }
+    }
+  ],
+  "config": {
+    "langId": 0,
+    "sampleRate": 16000,
+    "executionProviders": ["dml", "cpu"]
+  }
+}

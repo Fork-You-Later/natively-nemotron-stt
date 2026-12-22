@@ -1,0 +1,8 @@
+{
+  "name": "natively-nemotron-stt",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Nemotron whisper STT plugin delivered through Natively's extension host 'stt' capability (PR-5).",
+  "exports": { ".": "./dist/index.js" }
+}
